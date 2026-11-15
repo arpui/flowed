@@ -1931,7 +1931,8 @@ def run_algebra(args, cli, prof_dir: Path, rep: "Report", quiet: bool) -> Report
         rep.check(bool(start.get("ok")), "la prova de nivell arrenca (checks Compute:/Steps:)",
                   str(start.get("text", ""))[:80].replace("\n", " "))
         total_cp = int(start.get("total") or 0)
-        rep.check(total_cp == 12, "el pla de la prova fa 12 preguntes (checkpoint_items)", str(total_cp))
+        want_cp = int(M7["meta"].get("checkpoint_items") or 0)   # not hardcoded: the level file decides (21 since the go_active batch, was 12)
+        rep.check(total_cp == want_cp, f"el pla de la prova fa {want_cp} preguntes (checkpoint_items)", str(total_cp))
         r, asked_cp, n_compute, n_steps = None, 0, 0, 0
         for _ in range(total_cp + 2):
             run = cu._read_json(cu.run_file(prof_dir), None)
@@ -1958,7 +1959,7 @@ def run_algebra(args, cli, prof_dir: Path, rep: "Report", quiet: bool) -> Report
                   "la prova barreja preguntes compute i de passos del banc d'm7",
                   f"compute {n_compute} · steps {n_steps}")
         rep.check(res.get("correct") == res.get("items") and res.get("result") == "pass",
-                  "12/12 i veredicte «pass»: els checks Compute:/Steps: es resolen en viu",
+                  f"{asked_cp}/{asked_cp} i veredicte «pass»: els checks Compute:/Steps: es resolen en viu",
                   json.dumps({k: res.get(k) for k in ("correct", "items", "result")}))
     except Exception as e:
         rep.check(False, "la prova de nivell en viu (CLI)", f"{type(e).__name__}: {e}")
