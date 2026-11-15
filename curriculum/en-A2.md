@@ -1,7 +1,7 @@
 ---
 language: English
 level: A2
-version: 2
+version: 3
 status: esborrany
 pass_mark: 80
 carry_mark: 65
@@ -11,7 +11,9 @@ ready_share: 50
 
 # English A2 — currículum
 
-> **Esborrany v2, pendent de revisió docent** contra el MCER i l'English Grammar / Vocabulary Profile. Serveix per fixar el marc; el contingut es pot canviar (vegeu «Ids i versions»).
+> **Esborrany v3, pendent de revisió docent** contra el MCER i l'English Grammar / Vocabulary Profile. Serveix per fixar el marc; el contingut es pot canviar (vegeu «Ids i versions»).
+>
+> **v3 (2026-11-15):** `a2.comparatives_superlatives` promociona a A1 com a `a1.comparatives` (cap alumne n'havia fet encara els ítems de banc). `a2.prepositions_time_place` amplia el `Forms:` de lloc amb *behind, between, opposite, in front of, above, below, on the left, on the right* i rep 10 ítems nous de banc.
 
 ## Com es llegeix aquest fitxer
 
@@ -91,8 +93,8 @@ Check:
 Can do: Say exactly when and where things happen.
 Depth: deep
 Weight: 2
-Forms: time: at (hours, night), on (days, dates), in (months, years, seasons); place: in, on, at, under, next to
-Tags: #prepositions, at, on, in, under, next to
+Forms: time: at (hours, night), on (days, dates), in (months, years, seasons); place: in, on, at, under, next to, behind, between, opposite, in front of, above, below, on the left, on the right
+Tags: #prepositions, at, on, in, under, next to, behind, between, opposite, in front of, above, below, on the left, on the right
 Signals: at, on, in, under, next to, between, behind, opposite, in front of, above, across, near, from, before, after, during, until, by, preposition, prepositions, when, where, time, place, monday, tuesday, wednesday, thursday, friday, saturday, sunday, january, february, march, april, may, june, july, august, september, october, december, november, morning, afternoon, evening, night, weekend, o'clock, table, box, room, park, street, city, school, home
 Check:
 - Complete: The meeting is ___ Monday ___ 9 o'clock. → on, at
@@ -147,18 +149,6 @@ Check:
 - Complete: I ___ (read) a book when the phone rang. → was reading
 - Complete: They ___ (not/sleep) at 10 PM. → weren't sleeping / were not sleeping
 - Correct: She was walk in the park. → She was walking in the park.
-
-### a2.comparatives_superlatives — Comparatives and superlatives [core]
-Can do: Compare people, places and things, and say which is the most or the least.
-Depth: normal
-Weight: 2
-Forms: -er than; more ___ than; the -est; the most ___; as ... as; good – better – best; bad – worse – worst
-Tags: #grammar, taller, better, worse, more, most, than, best, worst
-Signals: than, taller, better, worse, more, most, best, worst, older, bigger, cheaper, biggest, the oldest, as
-Check:
-- Complete: My brother is ___ (tall) than me. → taller
-- Complete: This is the ___ (interesting) book in the shop. → most interesting
-- Correct: She is more taller than her sister. → She is taller than her sister.
 
 ### a2.modals_ability_obligation — can, must, have to, should [core]
 Can do: Say what I can do, what I must do, what is forbidden, and give advice.
@@ -296,4 +286,5 @@ Check:
 ## Retirades
 
 - `a2.restaurant` → substituïda per `a2.shopping_restaurant`.
+- `a2.comparatives_superlatives` → promocionada a A1 com a `a1.comparatives` (v3, 2026-11-15); el seu banc passa a `curriculum/bank/en-A1/a1.comparatives.json` amb ids nous.
 - `a2.describing_people`, `a2.first_conditional`, `a2.adverbs_frequency_time`: eren a l'esborrany inicial i es van retirar abans que cap alumne les usés; els ids es poden reutilitzar.

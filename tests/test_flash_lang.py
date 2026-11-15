@@ -92,14 +92,14 @@ class LangMirror(unittest.TestCase):
 
 
 class LevelCounts(unittest.TestCase):
-    def test_a1_asks_for_80_percent_of_16_lists_so_13_are_needed(self):
+    def test_a1_asks_for_80_percent_of_19_lists_so_16_are_needed(self):
         a1 = cu.load_curriculum(REPO_ROOT / "curriculum" / "en-A1.md")
         self.assertEqual(a1["meta"]["flash_share"], 80)
         lists = cu.flash_lists(REPO_ROOT, "en-A1")
-        self.assertEqual(len(lists), 16)
+        self.assertEqual(len(lists), 19)
         fp = cu.flash_progress(REPO_ROOT, a1, Path(tempfile.mkdtemp()), "en-A1")
-        self.assertEqual((fp["total"], fp["needed"], fp["closed"], fp["met"]), (16, math.ceil(16 * 80 / 100), 0, False))
-        self.assertEqual(fp["needed"], 13)
+        self.assertEqual((fp["total"], fp["needed"], fp["closed"], fp["met"]), (19, math.ceil(19 * 80 / 100), 0, False))
+        self.assertEqual(fp["needed"], 16)
 
     def test_a2_has_seven_lists_and_no_requirement(self):
         a2 = cu.load_curriculum(REPO_ROOT / "curriculum" / "en-A2.md")

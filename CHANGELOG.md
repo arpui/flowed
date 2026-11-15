@@ -2,6 +2,30 @@
 
 All notable changes to Fluent will be documented in this file.
 
+## [Unreleased] — content: English A1 round (2026-11-15)
+
+Content only — no core changes; deploy is a plain rsync (docs/MIGRACIO-LLVM.md).
+
+- **A1 grammar (all `[extra]`, no bar change):** `a1.prepositions_place` (in/on/under/behind/in
+  front of/next to/above/below/between/opposite/on the left/on the right — 24 bank items + Flash
+  drill `24-prepositions-place`), `a1.there_was_were` (probe of the past; 14 items), and
+  `a1.comparatives` — promoted from `a2.comparatives_superlatives` (bank never seen by a learner)
+  with 12 new items for the adjectives that were missing (short, old, large, modern, boring,
+  scary + superlatives) + Flash drill `25-comparatives-super`.
+- **A1 vocabulary:** the 8 Flash `competence` ids that pointed at nothing now exist in
+  `en-A1.md` (`vocab_home/animals/verbs/time/places_transport/jobs/body/weather_nature`) with
+  20 bank items each; the new `a1.vocab_places_town` (32 town places) with a bank and the Flash
+  list `13-places-town`; `06-adjectives`/`10-clothes_colors` re-pointed to the existing
+  `a1.vocab_colors_adjectives` / `a1.vocab_clothes`.
+- **`a1.there_is_are`:** `How many … are there?` in the Forms + 5 bank items.
+- **A2:** `a2.prepositions_time_place` gains the missing place prepositions in Forms/Tags + 10
+  bank items; comparatives leave A2 (listed in Retirades). `en-A1.md` v2 (36 competences,
+  `checkpoint_items: 33`), `en-A2.md` v3.
+- **New test `tests/test_content_maps.py`:** every Flash `competence` exists in its level md;
+  bank files are exactly the level's competences. A1 Flash is now 19 lists (`flash_share: 80`
+  asks 16 closed, was 13). All new bank items are `validated` (they are served — see
+  `hooks/bank.py load_bank`), pending the teacher's 10 % sample to flip them `reviewed`.
+
 ## [0.6.0] — 2026-10-07
 
 The unified core: one engine, two domains (`language|math`), and the plan for

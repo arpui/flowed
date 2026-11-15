@@ -1,18 +1,20 @@
 ---
 language: English
 level: A1
-version: 1
+version: 2
 status: esborrany
 pass_mark: 80
 carry_mark: 65
-checkpoint_items: 24
+checkpoint_items: 33
 ready_share: 50
 flash_share: 80
 ---
 
 # English A1 — currículum
 
-> **Esborrany v1, pendent de revisió docent.** Primer nivell del camí: **parteix de zero**, sense coneixement previ d'anglès (el que les apps anomenen «A0»; el MCER no el defineix com a nivell, així que no té fitxer propi: és el punt de partida d'aquest). Arriba fins a l'A1 del MCER.
+> **Esborrany v2, pendent de revisió docent.** Primer nivell del camí: **parteix de zero**, sense coneixement previ d'anglès (el que les apps anomenen «A0»; el MCER no el defineix com a nivell, així que no té fitxer propi: és el punt de partida d'aquest). Arriba fins a l'A1 del MCER.
+>
+> **v2 (2026-11-15):** hi entren `a1.prepositions_place`, `a1.there_was_were` i `a1.comparatives` (aquesta promocionada des d'A2, on el banc encara no l'havia vist ningú), les tres **[extra]**: es practiquen però no enduriren el barem de promoció. També hi entren 10 competències de vocabulari que les llistes Flash d'A1 ja referenciaven (`vocab_home`, `vocab_animals`, `vocab_verbs`, `vocab_time`, `vocab_places_transport`, `vocab_jobs`, `vocab_body`, `vocab_weather_nature`) i la nova `vocab_places_town`; totes amb banc propi. `checkpoint_items` puja a 33 (= competències core).
 >
 > El format, l'ordre, la promoció de nivell i la política d'ids són els de `en-A2.md` («Com es llegeix aquest fitxer»); aquí només hi ha el contingut. **Tot el contingut és en anglès** (enunciats, `Can do`, `Check`): cap competència depèn de l'idioma natiu de l'alumne, així que el mateix fitxer serveix per a qualsevol.
 
@@ -126,13 +128,52 @@ Can do: Say what there is in a place.
 Depth: normal
 Weight: 2
 Requires: a1.articles_plurals
-Forms: (+) There is a/an ..., There are some ...; (-) There isn't ..., There aren't ...; (?) Is there ...? Are there ...?
-Tags: #grammar, #agreement, there is, there are, there's, there isn't, there aren't
-Signals: there is, there are, there's, there isn't, there aren't, is there, are there, on the table, in the room, in the street, in the park, in my bag, many, some, any
+Forms: (+) There is a/an ..., There are some ...; (-) There isn't ..., There aren't ...; (?) Is there ...? Are there ...? How many + plural noun + are there ...?
+Tags: #grammar, #agreement, there is, there are, there's, there isn't, there aren't, how many, are there, is there
+Signals: there is, there are, there's, there isn't, there aren't, is there, are there, how many, on the table, in the room, in the street, in the park, in my bag, many, some, any
 Check:
 - Complete: ___ a book on the table. → There is / There's
 - Complete: ___ many cars in the street? → Are there
 - Correct: There is three cats. → There are three cats.
+
+### a1.prepositions_place — Prepositions of place [extra]
+Can do: Say where people and things are.
+Depth: light
+Weight: 1
+Requires: a1.articles_plurals
+Forms: in, on, under, behind, in front of, next to, above, below, between, opposite, on the left (of), on the right (of).
+Tags: #prepositions, #grammar, in, on, under, behind, in front of, next to, above, below, between, opposite, on the left, on the right
+Signals: under, behind, in front of, next to, above, below, between, opposite, left, right, table, bed, sofa, chair, door, garden, school, shop, bank, park, cinema, where, place
+Check:
+- Complete: The cat is ___ (sota) the table. → under
+- Complete: The shop is ___ (al costat de) the bank. → next to
+- Correct: The garden between the house and the shop is big. → The garden is between the house and the shop.
+
+### a1.there_was_were — There was / There were [extra]
+Can do: Say what there was in a place in the past, in a simple way.
+Depth: light
+Weight: 1
+Requires: a1.there_is_are
+Forms: (+) There was a ..., There were two ...; (-) There wasn't ..., There weren't ...; (?) Was there ...? Were there ...?
+Tags: #grammar, #agreement, there was, there were, wasn't, weren't, was there, were there
+Signals: there was, there were, wasn't, weren't, was, were, yesterday, last night, ago, park, street, garden, room
+Check:
+- Complete: There ___ a big tree in this street, many years ago. → was
+- Complete: ___ there any flowers in the garden yesterday? → Were
+- Correct: There was two dogs in the street. → There were two dogs in the street.
+
+### a1.comparatives — Comparatives and superlatives [extra]
+Can do: Compare people, places and things, and say which is the most or the least.
+Depth: normal
+Weight: 2
+Requires: a1.vocab_colors_adjectives
+Forms: -er than; more ___ than; the -est; the most ___; as ... as; good – better – best; bad – worse – worst.
+Tags: #grammar, #agreement, taller, shorter, older, larger, bigger, hotter, happier, easier, scarier, more, most, than, best, better, worse, worst
+Signals: than, taller, shorter, older, larger, bigger, hotter, happier, easier, scarier, more, most, best, worst, worse, oldest, biggest, shortest, largest, hottest, scariest, modern, boring, beautiful
+Check:
+- Complete: My brother is ___ (tall) than me. → taller
+- Complete: This is the ___ (interesting) book in the shop. → most interesting
+- Correct: She is more taller than her sister. → She is taller than her sister.
 
 ### a1.can_ability — Can (ability) [core]
 Can do: Say what I can and cannot do.
@@ -299,3 +340,93 @@ Check:
 - Meaning: number one in the order, before the second → first
 - Meaning: the position after the seventh → eighth
 - Complete: My birthday is in May, the ___ month. (cinquè) → fifth
+
+### a1.vocab_home — Home and furniture [core]
+Can do: Name the rooms and the big things in a house.
+Depth: light
+Weight: 1
+Words: house, home, kitchen, bedroom, bathroom, window, door, table, chair, bed, floor, garden, key, flat, living room, room, wall, sofa, shower
+Check:
+- Meaning: the room where you sleep → bedroom
+- Meaning: you open it to go into a house → door
+- Complete: In the ___ (cuina) there is a big table. → kitchen
+
+### a1.vocab_animals — Common animals [core]
+Can do: Name the animals you see at home, on the farm and in the city.
+Depth: light
+Weight: 1
+Words: dog, cat, bird, fish, horse, cow, pig, sheep, rabbit, mouse, duck, chicken
+Check:
+- Meaning: a small animal that says 'miau' and likes fish → cat
+- Meaning: a big farm animal that gives us milk → cow
+- Complete: The ___ (cavall) runs very fast. → horse
+
+### a1.vocab_verbs — Everyday verbs [core]
+Can do: Say the basic things people do.
+Depth: light
+Weight: 1
+Words: eat, drink, sleep, read, write, run, swim, sing, play, see, go, come, be, have, do, speak, listen, work, live, like, want, buy
+Check:
+- Meaning: you do it every night in your bed → sleep
+- Meaning: you do it with a book and your eyes → read
+- Complete: I ___ (menjar) an apple every day. → eat
+
+### a1.vocab_time — Time words [core]
+Can do: Say when things happen: today, tomorrow, morning, week.
+Depth: light
+Weight: 1
+Words: today, tomorrow, yesterday, morning, afternoon, evening, night, day, week, month, year, hour, always
+Check:
+- Meaning: the day after today → tomorrow
+- Meaning: the part of the day when you wake up → morning
+- Complete: There are seven days in a ___ (setmana). → week
+
+### a1.vocab_places_transport — Places and transport [core]
+Can do: Name the places you go to and the vehicles you travel in.
+Depth: light
+Weight: 1
+Words: street, school, hospital, shop, supermarket, restaurant, station, airport, car, bus, train, ticket
+Check:
+- Meaning: a place with beds where sick people go → hospital
+- Meaning: you buy this to travel on the train → ticket
+- Complete: Don't play in the ___ (carrer). → street
+
+### a1.vocab_places_town — Town and city places [core]
+Can do: Name the places of a town: the library, the bakery, the museum.
+Depth: light
+Weight: 1
+Words: school, bus stop, swimming pool, house, playground, library, hospital, police station, fire station, zoo, car park, cinema, sports centre, park, supermarket, café, street, shopping centre, town hall, square, museum, theatre, bakery, church, greengrocer's, chemist's, butcher's, post office, bank, pet shop, dentist, music shop
+Check:
+- Meaning: you borrow books here → library
+- Meaning: you buy bread and cakes here → bakery
+- Complete: There is a big ___ (biblioteca) next to the school. → library
+
+### a1.vocab_jobs — Jobs and work [core]
+Can do: Name the common jobs and the things connected with work.
+Depth: light
+Weight: 1
+Words: teacher, student, doctor, nurse, police officer, waiter, driver, cook, office, job, money, computer
+Check:
+- Meaning: a person who teaches students at school → teacher
+- Meaning: a person who drives a bus or a taxi → driver
+- Complete: A ___ (metge) works in a hospital. → doctor
+
+### a1.vocab_body — The body [core]
+Can do: Name the parts of the body.
+Depth: light
+Weight: 1
+Words: head, face, hair, eye, eyes, ear, ears, nose, mouth, tooth, teeth, arm, hand, hands, leg, foot, feet
+Check:
+- Meaning: you see with it, and you have two of them → eye
+- Meaning: you walk on it, and you have two of them → foot
+- Complete: You smell with your ___ (nas). → nose
+
+### a1.vocab_weather_nature — Weather and nature [core]
+Can do: Talk about the weather and the natural world.
+Depth: light
+Weight: 1
+Words: sun, rain, snow, wind, cloud, clouds, sky, tree, flower, sea, beach, mountain, river
+Check:
+- Meaning: it shines in the day and makes things hot → sun
+- Meaning: water falls from the sky → rain
+- Complete: The ___ (vent) moves the trees. → wind

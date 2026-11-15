@@ -504,9 +504,9 @@ console.log("language drill and dictation");
 
   // The shipped lists: every drill and dictation item is valid, A1 and A2 each have their lists.
   const shipped = listsCa.filter((l) => l.kind === "drill" || l.kind === "dictation");
-  check("shipped drill and dictation lists: 11 lists (A1 4, A2 7), each with items", shipped.length === 11 && shipped.every((l) => l.words.length >= 12 && l.words.length <= 20 || l.kind === "dictation" && l.words.length >= 10), shipped.map((l) => `${l.id}:${l.words.length}`));
-  check("shipped: 4 new A1 lists (20…23) and 7 A2 lists (01…07), by level", listsCa.filter((l) => l.level === "A1" && l.kind).length === 4 && listsCa.filter((l) => l.level === "A2" && l.kind).length === 7);
-  check("shipped: A1 has 16 lists in all (12 translation + 4), A2 has 7", listsCa.filter((l) => l.level === "A1").length === 16 && listsCa.filter((l) => l.level === "A2").length === 7);
+  check("shipped drill and dictation lists: 13 lists (A1 6, A2 7), each with items", shipped.length === 13 && shipped.every((l) => l.words.length >= 12 && l.words.length <= 20 || l.kind === "dictation" && l.words.length >= 10), shipped.map((l) => `${l.id}:${l.words.length}`));
+  check("shipped: 6 A1 drill/dictation lists (20…25) and 7 A2 lists (01…07), by level", listsCa.filter((l) => l.level === "A1" && l.kind).length === 6 && listsCa.filter((l) => l.level === "A2" && l.kind).length === 7);
+  check("shipped: A1 has 19 lists in all (13 translation + 6), A2 has 7", listsCa.filter((l) => l.level === "A1").length === 19 && listsCa.filter((l) => l.level === "A2").length === 7);
 
   // The level of an A2 learner: only the A2 lists.
   const a2Dir = fs.mkdtempSync(path.join(os.tmpdir(), "flash-a2-"));
@@ -525,7 +525,7 @@ console.log("language drill and dictation");
   try {
     fs.writeFileSync(path.join(oddDir, "learner-profile.json"), JSON.stringify({ learner: { native_language: "català", target_language: "anglès", current_level: "", target_level: "A1" } }));
     const odd = flashListsResponse(root, oddDir) as any;
-    check("current_level empty + target A1: Flash on, level A1, the 16 A1 lists", odd.enabled === true && odd.level === "A1" && odd.lists.length === 16 && odd.lists.every((l: List) => l.level === "A1"), [odd.enabled, odd.level, odd.lists.length]);
+    check("current_level empty + target A1: Flash on, level A1, the 19 A1 lists", odd.enabled === true && odd.level === "A1" && odd.lists.length === 19 && odd.lists.every((l: List) => l.level === "A1"), [odd.enabled, odd.level, odd.lists.length]);
   } finally {
     fs.rmSync(oddDir, { recursive: true, force: true });
   }

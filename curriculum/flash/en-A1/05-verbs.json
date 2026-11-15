@@ -1,6 +1,7 @@
 {
   "id": "en-A1.flash.verbs",
   "level": "A1",
+  "competence": "a1.vocab_verbs",
   "title": { "ca": "Verbs", "es": "Verbos", "en": "Verbs" },
   "words": [
     { "id": "eat", "target": ["to eat", "eat"], "native": { "ca": ["menjar"], "es": ["comer"] } },

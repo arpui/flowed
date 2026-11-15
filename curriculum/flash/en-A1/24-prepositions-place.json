@@ -1,0 +1,25 @@
+{
+  "id": "en-A1.flash.prepositions-place",
+  "level": "A1",
+  "kind": "drill",
+  "competence": "a1.prepositions_place",
+  "title": {"ca": "Preposicions de lloc", "es": "Preposiciones de lugar", "en": "Prepositions of place"},
+  "items": [
+    {"id": "under", "prompt": "The cat sleeps ___ the table. (sota)", "answer": ["under"]},
+    {"id": "on", "prompt": "My bag is ___ the desk. (sobre, tocant)", "answer": ["on"]},
+    {"id": "in_front", "prompt": "The dog sits ___ the door. (davant de)", "answer": ["in front of"]},
+    {"id": "behind", "prompt": "The shop is ___ the church. (darrere de)", "answer": ["behind"]},
+    {"id": "next_to", "prompt": "Our house is ___ the school. (al costat de)", "answer": ["next to"]},
+    {"id": "between", "prompt": "The garden is ___ the house and the shop. (entre)", "answer": ["between"]},
+    {"id": "above", "prompt": "The lamp is ___ the table, high up. (per sobre de)", "answer": ["above"]},
+    {"id": "below", "prompt": "The fish swims ___ the boat, deep down. (a sota de)", "answer": ["below"]},
+    {"id": "opposite", "prompt": "The bakery is ___ the theatre, facing it. (a l'altre costat de)", "answer": ["opposite"]},
+    {"id": "left", "prompt": "Turn left: the bookshop is ___ the bank. (a l'esquerra de)", "answer": ["on the left"]},
+    {"id": "right", "prompt": "The park is ___ the hospital. (a la dreta de)", "answer": ["on the right"]},
+    {"id": "in", "prompt": "The kids are ___ the classroom. (dins de)", "answer": ["in"]},
+    {"id": "ch_between", "prompt": "The ball is ___ the two chairs.", "answer": ["between"], "options": ["between", "above", "opposite"]},
+    {"id": "ch_behind", "prompt": "The dog sits at the back of the door: it is ___ the door.", "answer": ["behind"], "options": ["behind", "in front of", "above"]},
+    {"id": "ch_above", "prompt": "The lamp is over the table: it is ___ the table.", "answer": ["above"], "options": ["above", "under", "between"]},
+    {"id": "ch_opposite", "prompt": "They face each other: the bank is ___ the shop.", "answer": ["opposite"], "options": ["opposite", "next to", "below"]}
+  ]
+}

@@ -2,7 +2,6 @@
   "id": "en-A2.flash.comparatives",
   "level": "A2",
   "kind": "drill",
-  "competence": "a2.comparatives_superlatives",
   "title": { "ca": "Comparatius", "es": "Comparativos", "en": "Comparatives" },
   "items": [
     { "id": "big", "prompt": "big → comparative", "answer": ["bigger"] },

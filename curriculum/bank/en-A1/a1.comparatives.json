@@ -1,7 +1,7 @@
 [
   {
-    "id": "a2.comparatives_superlatives.001",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.001",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My brother is ___ (tall) than me.",
@@ -14,8 +14,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.002",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.002",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (interesting) book in the shop.",
@@ -28,8 +28,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.003",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.003",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This car is ___ (expensive) than that one.",
@@ -42,8 +42,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.004",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.004",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (fast) runner in the class.",
@@ -56,8 +56,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.005",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.005",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "Today is ___ (hot) than yesterday.",
@@ -70,8 +70,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.006",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.006",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (big) city in the country.",
@@ -84,8 +84,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.007",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.007",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My phone is ___ (new) than yours.",
@@ -98,8 +98,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.008",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.008",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "She is the ___ (intelligent) student in the class.",
@@ -112,8 +112,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.009",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.009",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This exercise is ___ (difficult) than the last one.",
@@ -126,8 +126,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.010",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.010",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (good) player on the team.",
@@ -140,8 +140,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.011",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.011",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This food is ___ (bad) than I expected.",
@@ -154,8 +154,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.012",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.012",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "That was the ___ (bad) film I've ever seen.",
@@ -168,8 +168,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.013",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.013",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My sister is ___ (old) than me.",
@@ -182,8 +182,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.014",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.014",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (cheap) hotel in the city.",
@@ -196,8 +196,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.015",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.015",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "The blue dress is ___ (nice) than the red one.",
@@ -210,8 +210,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.016",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.016",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (tall) person in his family.",
@@ -224,8 +224,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.017",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.017",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This test was ___ (easy) than the last one.",
@@ -238,8 +238,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.018",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.018",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "She is the ___ (young) in the family.",
@@ -252,8 +252,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.019",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.019",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This restaurant is ___ (popular) than the other one.",
@@ -266,8 +266,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.020",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.020",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (famous) actor in the country.",
@@ -280,8 +280,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.021",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.021",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My car is ___ (fast) than yours.",
@@ -294,8 +294,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.022",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.022",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (comfortable) sofa we have.",
@@ -308,8 +308,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.023",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.023",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "Today the weather is ___ (bad) than yesterday.",
@@ -322,8 +322,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.024",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.024",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (funny) joke I've heard today.",
@@ -336,8 +336,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.025",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.025",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He runs ___ (fast) than his brother.",
@@ -350,8 +350,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.026",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.026",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This dress is ___ (beautiful) than that one.",
@@ -364,8 +364,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.027",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.027",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My house is ___ (small) than hers.",
@@ -378,8 +378,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.028",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.028",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (long) river in the country.",
@@ -392,8 +392,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.029",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.029",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This coffee is ___ (strong) than that one.",
@@ -406,8 +406,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.030",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.030",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (busy) person I know.",
@@ -420,8 +420,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.031",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.031",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This bag is ___ (heavy) than mine.",
@@ -434,8 +434,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.032",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.032",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "That was the ___ (good) meal I've had in years.",
@@ -448,8 +448,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.033",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.033",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My English is ___ (good) than it was last year.",
@@ -462,8 +462,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.034",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.034",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (quiet) street in the neighbourhood.",
@@ -476,8 +476,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.035",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.035",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is ___ (strong) than his father.",
@@ -490,8 +490,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.036",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.036",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This is the ___ (crowded) beach I've ever seen.",
@@ -504,8 +504,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.037",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.037",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My new job is ___ (stressful) than the old one.",
@@ -518,8 +518,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.038",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.038",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "She is the ___ (creative) designer in the team.",
@@ -532,8 +532,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.039",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.039",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This soup is ___ (spicy) than the other one.",
@@ -546,8 +546,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.040",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.040",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "He is the ___ (reliable) worker in the office.",
@@ -560,8 +560,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.041",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.041",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "My brother is as ___ (tall) as me.",
@@ -574,8 +574,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.042",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.042",
+    "competence": "a1.comparatives",
     "type": "complete",
     "instruction": "Complete the sentence.",
     "sentence": "This film isn't as ___ (good) as the book.",
@@ -588,8 +588,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.043",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.043",
+    "competence": "a1.comparatives",
     "type": "correct",
     "instruction": "Correct the sentence.",
     "sentence": "She is more taller than her sister.",
@@ -602,8 +602,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.044",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.044",
+    "competence": "a1.comparatives",
     "type": "correct",
     "instruction": "Correct the sentence.",
     "sentence": "This is the most best restaurant in town.",
@@ -616,8 +616,8 @@
     "source": "claude · 2026-09-24"
   },
   {
-    "id": "a2.comparatives_superlatives.045",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.045",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -637,8 +637,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.046",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.046",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it negative.",
     "sentence": "Tom is taller than Ben.",
@@ -653,8 +653,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.047",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.047",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -674,8 +674,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.048",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.048",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it a question.",
     "sentence": "The bus is cheaper than the train.",
@@ -688,8 +688,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.049",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.049",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -709,8 +709,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.050",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.050",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it a question.",
     "sentence": "This book is the most interesting one.",
@@ -723,8 +723,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.051",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.051",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -745,8 +745,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.052",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.052",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it the comparative form.",
     "sentence": "This phone is cheap.",
@@ -759,8 +759,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.053",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.053",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -779,8 +779,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.054",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.054",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it the superlative form.",
     "sentence": "She is a good cook.",
@@ -793,8 +793,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.055",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.055",
+    "competence": "a1.comparatives",
     "type": "order",
     "instruction": "Put the words in order.",
     "words": [
@@ -815,8 +815,8 @@
     "source": "claude · 2026-10-17"
   },
   {
-    "id": "a2.comparatives_superlatives.056",
-    "competence": "a2.comparatives_superlatives",
+    "id": "a1.comparatives.056",
+    "competence": "a1.comparatives",
     "type": "transform",
     "instruction": "Make it the superlative form.",
     "sentence": "This street is very long.",
@@ -827,5 +827,173 @@
     "why": "Short adjective: the + long + -est.",
     "status": "validated",
     "source": "claude · 2026-10-17"
+  },
+  {
+    "id": "a1.comparatives.057",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "My ruler is ___ (short) than yours.",
+    "context": "",
+    "answer": "shorter",
+    "also_accept": [],
+    "options": [],
+    "why": "Short takes -er: shorter.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.058",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "This is ___ (short) road in our town.",
+    "context": "",
+    "answer": "the shortest",
+    "also_accept": [],
+    "options": [],
+    "why": "The -est form: the shortest.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.059",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "My grandfather is ___ (old) than my father.",
+    "context": "",
+    "answer": "older",
+    "also_accept": [],
+    "options": [],
+    "why": "Old takes -er: older.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.060",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "He is ___ (old) person in our street.",
+    "context": "",
+    "answer": "the oldest",
+    "also_accept": [],
+    "options": [],
+    "why": "The -est form: the oldest.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.061",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "Our city is ___ (large) than their city.",
+    "context": "",
+    "answer": "larger",
+    "also_accept": [],
+    "options": [],
+    "why": "Large takes -r: larger.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.062",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "It is ___ (large) park in town.",
+    "context": "",
+    "answer": "the largest",
+    "also_accept": [],
+    "options": [],
+    "why": "The -est form: the largest.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.063",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "This building is ___ (modern) than the old one.",
+    "context": "",
+    "answer": "more modern",
+    "also_accept": [],
+    "options": [],
+    "why": "Two-syllable modern: more modern.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.064",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "It is ___ (modern) school in the city.",
+    "context": "",
+    "answer": "the most modern",
+    "also_accept": [],
+    "options": [],
+    "why": "The most form: the most modern.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.065",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "This film is ___ (boring) than that one.",
+    "context": "",
+    "answer": "more boring",
+    "also_accept": [],
+    "options": [],
+    "why": "Boring: more boring.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.066",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "It is ___ (boring) lesson in the world!",
+    "context": "",
+    "answer": "the most boring",
+    "also_accept": [],
+    "options": [],
+    "why": "The most form: the most boring.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.067",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "This film is ___ (scary) than the book.",
+    "context": "",
+    "answer": "scarier",
+    "also_accept": [],
+    "options": [],
+    "why": "Scary ends in -y: scarier.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
+  },
+  {
+    "id": "a1.comparatives.068",
+    "competence": "a1.comparatives",
+    "type": "complete",
+    "instruction": "Complete the sentence.",
+    "sentence": "It is ___ (scary) film for kids.",
+    "context": "",
+    "answer": "the scariest",
+    "also_accept": [],
+    "options": [],
+    "why": "The -est form: the scariest.",
+    "status": "validated",
+    "source": "claude · 2026-11-15"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "id": "en-A1.flash.clothes_colors",
   "level": "A1",
-  "competence": "a1.vocab_clothes_colors",
+  "competence": "a1.vocab_clothes",
   "title": { "ca": "Roba i colors", "es": "Ropa y colores", "en": "Clothes and colors" },
   "words": [
     { "id": "shirt", "target": ["shirt", "t-shirt"], "native": { "ca": ["camisa", "samarreta"], "es": ["camisa", "camiseta"] } },

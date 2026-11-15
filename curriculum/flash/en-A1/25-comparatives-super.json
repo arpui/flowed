@@ -1,0 +1,29 @@
+{
+  "id": "en-A1.flash.comparatives-super",
+  "level": "A1",
+  "kind": "drill",
+  "competence": "a1.comparatives",
+  "title": {"ca": "Comparatius i superlatius", "es": "Comparativos y superlativos", "en": "Comparatives and superlatives"},
+  "items": [
+    {"id": "short_comp", "prompt": "short → comparative", "answer": ["shorter"]},
+    {"id": "short_sup", "prompt": "short → superlative", "answer": ["the shortest", "shortest"]},
+    {"id": "big_comp", "prompt": "big → comparative", "answer": ["bigger"]},
+    {"id": "big_sup", "prompt": "big → superlative", "answer": ["the biggest", "biggest"]},
+    {"id": "hot_comp", "prompt": "hot → comparative", "answer": ["hotter"]},
+    {"id": "hot_sup", "prompt": "hot → superlative", "answer": ["the hottest", "hottest"]},
+    {"id": "old_comp", "prompt": "old → comparative", "answer": ["older"]},
+    {"id": "old_sup", "prompt": "old → superlative", "answer": ["the oldest", "oldest"]},
+    {"id": "large_comp", "prompt": "large → comparative", "answer": ["larger"]},
+    {"id": "large_sup", "prompt": "large → superlative", "answer": ["the largest", "largest"]},
+    {"id": "happy_comp", "prompt": "happy → comparative", "answer": ["happier"]},
+    {"id": "happy_sup", "prompt": "happy → superlative", "answer": ["the happiest", "happiest"]},
+    {"id": "easy_comp", "prompt": "easy → comparative", "answer": ["easier"]},
+    {"id": "easy_sup", "prompt": "easy → superlative", "answer": ["the easiest", "easiest"]},
+    {"id": "scary_comp", "prompt": "scary → comparative", "answer": ["scarier"]},
+    {"id": "modern_comp", "prompt": "modern → comparative", "answer": ["more modern"]},
+    {"id": "boring_comp", "prompt": "boring → comparative", "answer": ["more boring"]},
+    {"id": "beautiful_sup", "prompt": "beautiful → superlative", "answer": ["the most beautiful", "most beautiful"]},
+    {"id": "good_sup", "prompt": "good → superlative", "answer": ["the best", "best"]},
+    {"id": "bad_sup", "prompt": "bad → superlative", "answer": ["the worst", "worst"]}
+  ]
+}

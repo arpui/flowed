@@ -29,9 +29,10 @@ BANK = REPO / "curriculum" / "bank"
 NEW_TYPES = ("order", "transform")
 NEW_COMPETENCES = {
     "en-A1": ["a1.verb_to_be", "a1.present_simple", "a1.question_words", "a1.have_got",
-              "a1.can_ability", "a1.there_is_are"],
+              "a1.can_ability", "a1.there_is_are",
+              "a1.comparatives"],   # was a2.comparatives_superlatives: promoted to A1 2026-11-15 with its 6+6
     "en-A2": ["a2.present_simple_vs_continuous", "a2.past_simple", "a2.past_continuous",
-              "a2.comparatives_superlatives", "a2.modals_ability_obligation",
+              "a2.modals_ability_obligation",
               "a2.future_going_to_will", "a2.present_perfect_experience"],
 }
 

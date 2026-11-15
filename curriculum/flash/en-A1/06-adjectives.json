@@ -1,7 +1,7 @@
 {
   "id": "en-A1.flash.adjectives",
   "level": "A1",
-  "competence": "a1.vocab_adjectives",
+  "competence": "a1.vocab_colors_adjectives",
   "title": { "ca": "Adjectius bàsics", "es": "Adjetivos básicos", "en": "Basic adjectives" },
   "words": [
     { "id": "good", "target": ["good"], "native": { "ca": ["bo", "bona"], "es": ["bueno", "buena"] } },

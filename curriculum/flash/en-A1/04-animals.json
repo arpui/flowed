@@ -1,6 +1,7 @@
 {
   "id": "en-A1.flash.animals",
   "level": "A1",
+  "competence": "a1.vocab_animals",
   "title": { "ca": "Els animals", "es": "Los animales", "en": "Animals" },
   "words": [
     { "id": "dog", "target": ["dog"], "native": { "ca": ["gos"], "es": ["perro"] } },

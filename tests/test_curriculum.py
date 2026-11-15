@@ -39,8 +39,8 @@ def days(start: int, n: int, ok=1):
 class ParseTest(unittest.TestCase):
     def test_the_real_file_is_valid(self):
         self.assertEqual(cu.validate_curriculum(CUR), [])
-        self.assertEqual(len(CUR["competencies"]), 19)
-        self.assertEqual(len(CORE), 16)
+        self.assertEqual(len(CUR["competencies"]), 18)
+        self.assertEqual(len(CORE), 15)
         self.assertEqual(CUR["meta"]["pass_mark"], 80)
 
     def test_check_splits_on_first_colon_and_last_arrow(self):
@@ -100,7 +100,7 @@ class StateTest(unittest.TestCase):
         for cid in CORE[:8]:
             for a in days(1, 6):
                 cu.record_answer(path, cid, bool(a[1]), a[0])
-        self.assertAlmostEqual(cu.progress(cu.summarize(CUR_N, path, None, OLD))["pct"], 50.0)
+        self.assertAlmostEqual(cu.progress(cu.summarize(CUR_N, path, None, OLD))["pct"], 100.0 * 8 / len(CORE))
         early = cu.progress(cu.summarize(CUR_N, path, "2026-09-02", OLD))["pct"]
         self.assertLess(early, 20.0)
 
@@ -235,7 +235,7 @@ class StorageAndSimTest(unittest.TestCase):
             for a in days(1, 6):
                 cu.record_answer(path, cid, True, a[0])
         text = cu.render_report(CUR_N, path, "2026-09-10", admin=True, cfg=OLD)
-        for needle in ("A2  ", "assolides 3/16", "GRAMÀTICA", "ADMIN", "Evolució setmanal", "ETA"):
+        for needle in ("A2  ", f"assolides 3/{len(CORE)}", "GRAMÀTICA", "ADMIN", "Evolució setmanal", "ETA"):
             self.assertIn(needle, text)
 
     def test_simulated_student_is_deterministic_and_reaches_a_verdict(self):
